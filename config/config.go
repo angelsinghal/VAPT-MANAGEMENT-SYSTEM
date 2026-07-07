@@ -51,7 +51,7 @@ type Config struct {
 
 func Load() (*Config, error) {
 	cfg := &Config{}
-	file, err := os.ReadFile("config/config.yaml")
+	file, err := os.ReadFile("../../config/config.yaml")
 	if err != nil {
 		return nil, fmt.Errorf("read config file: %w", err)
 	}

@@ -17,7 +17,6 @@ redis:
 
 jwt:
   access_token_ttl: 1440
-  refresh_token_ttl: 10080
 
 smtp:
   port: "587"
