@@ -1,0 +1,34 @@
+app:
+  env: development
+  port: 8080
+  upload_dir: uploads
+  log_level: info
+
+database:
+  host: localhost
+  port: 5432
+  user: postgres
+  name: vapt
+  sslmode: disable
+
+redis:
+  addr: localhost:6379
+  db: 0
+
+jwt:
+  access_token_ttl: 1440
+  refresh_token_ttl: 10080
+
+smtp:
+  port: "587"
+  from: "noreply@example.com"
+  enable_ssl: true
+  default_to: "admin@example.com"
+
+storage:
+  max_file_size_mb: 20
+  allowed_extensions:
+    - png
+    - jpg
+    - jpeg
+    - pdf

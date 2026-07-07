@@ -1,0 +1,17 @@
+openapi: 3.0.3
+info:
+  title: VAPT Management System API
+  version: 1.0.0
+paths:
+  /api/auth/login:
+    post:
+      summary: Login
+      responses:
+        '200':
+          description: Successful login
+  /api/tasks:
+    get:
+      summary: List tasks
+      responses:
+        '200':
+          description: Tasks retrieved
